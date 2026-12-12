@@ -23,14 +23,12 @@ html[data-theme=light] .xp-row:hover .il{--il-line:#2f2f2f}
 .il .wing{transform-box:fill-box;transform-origin:25% 100%;animation:flap .12s ease-in-out infinite alternate;animation-delay:var(--w,0s)}
 .il .lid{transform-box:fill-box;transform-origin:50% 50%;animation:lidblink 5s ease-in-out infinite}
 .il .ear{transform-box:fill-box;transform-origin:50% 100%;animation:earflick 6s ease-in-out infinite;animation-delay:var(--e,0s)}
-.il .fin{transform-box:fill-box;transform-origin:50% 100%;animation:finsway 2s ease-in-out infinite alternate}
 .il .sway{transform-box:fill-box;transform-origin:50% 0;animation:sway 2.6s ease-in-out infinite}
-.il.paused .flow,.il.paused .bob,.il.paused .sway,.il.paused .wing,.il.paused .lid,.il.paused .ear,.il.paused .fin{animation-play-state:paused}
+.il.paused .flow,.il.paused .bob,.il.paused .sway,.il.paused .wing,.il.paused .lid,.il.paused .ear{animation-play-state:paused}
 @keyframes flow{to{stroke-dashoffset:-12}}
 @keyframes bob{50%{transform:translateY(-2.5px)}}
 @keyframes sway{50%{transform:rotate(9deg)}}
 @keyframes lidblink{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.1)}}
 @keyframes earflick{0%,88%,100%{transform:rotate(0)}91%{transform:rotate(-10deg)}94%{transform:rotate(6deg)}97%{transform:rotate(0)}}
-@keyframes finsway{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
 @keyframes flap{from{transform:rotate(-9deg)}to{transform:rotate(7deg)}}
-@media (prefers-reduced-motion:reduce){.il .lbl{opacity:1;transition:none}.il .st,.il .f{stroke-dashoffset:0;fill-opacity:1;transition:none}.il .rib{opacity:1;animation:none}.il .flow,.il .bob,.il .sway,.il .wing,.il .lid,.il .ear,.il .fin{animation:none}}
+@media (prefers-reduced-motion:reduce){.il .lbl{opacity:1;transition:none}.il .st,.il .f{stroke-dashoffset:0;fill-opacity:1;transition:none}.il .rib{opacity:1;animation:none}.il .flow,.il .bob,.il .sway,.il .wing,.il .lid,.il .ear,
