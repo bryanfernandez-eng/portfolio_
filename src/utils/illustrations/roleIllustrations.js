@@ -1,5 +1,5 @@
 import { ASSURANT_RIBBONS } from './assurantLogo'
-import { coop, intern } from './feamIllustrations'
+import { COOP_VIEW_BOX, coop, intern } from './feamIllustrations'
 import { panther } from './pantherIllustration'
 import { shark } from './sharkIllustration'
 import { tabling } from './tablingIllustration'
@@ -11,6 +11,10 @@ const ribbons = ASSURANT_RIBBONS.map((d, k) => `<path class="rib k${k}" style="-
 const assurant = isRolling => `<g transform="translate(0 -5) scale(.5)"><g>${isRolling ? ROLL_ANIMATION : ''}${ribbons}</g></g>`
 
 const STATIC_ILLUSTRATIONS = { gt: yellowJacket, coop, intern, init: tabling, fiu: panther, mdc: shark }
+
+const VIEW_BOXES = { coop: COOP_VIEW_BOX }
+
+export const getViewBox = id => VIEW_BOXES[id]
 
 export function getIllustration(id, isReduced) {
   if (id === 'assurant') return assurant(!isReduced)
