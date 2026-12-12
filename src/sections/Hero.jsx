@@ -16,12 +16,11 @@ function Hero() {
   const heroRef = useRef(null)
   const titleRef = useRef(null)
   const sceneRef = useRef(null)
-  const wipeRef = useRef(null)
   const isHeroVisible = useInView(heroRef, { isInitiallyInView: true })
   const isIdle = useIdle()
   const isAnimating = isHeroVisible && !isIdle
   const isDark = useTheme() === 'dark'
-  const { isPlaying, isDimmed, isFlipped, isInstant, isReady } = useHeroIntro({ heroRef, sceneRef, wipeRef })
+  const { isPlaying, isDimming, isFlipped, isInstant, isReady } = useHeroIntro(sceneRef)
 
   return (
     <header className={classNames('hero', isFlipped && 'intro-done', isFlipped && isDark && 'flipped')} id="hero" ref={heroRef}>
@@ -31,7 +30,7 @@ function Hero() {
         heroRef={heroRef}
         titleRef={titleRef}
         isPlaying={isPlaying}
-        isDimmed={isDimmed && isDark}
+        isDimmed={isDimming || (isFlipped && isDark)}
         isReady={isReady}
         isInstant={isInstant}
         isActive={isAnimating}
@@ -43,7 +42,6 @@ function Hero() {
       <p className="sub">
         {HERO_LINES.map(line => <span key={line}>{line}</span>)}
       </p>
-      <div className="wipe" ref={wipeRef} aria-hidden="true" />
     </header>
   )
 }

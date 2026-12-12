@@ -7,7 +7,16 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Anybody:wdth,wght@50..150,100..900&family=Red+Hat+Mono:wght@400;600&display=swap" rel="stylesheet" />
-    <script>try{if(localStorage.getItem('theme')==='light')document.documentElement.dataset.theme='light'}catch(e){}</script>
+    <script>
+      try {
+        const root = document.documentElement
+        if (localStorage.getItem('theme') === 'light') root.dataset.theme = 'light'
+        else if (sessionStorage.getItem('lensIntro') !== '1' && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          root.dataset.theme = 'light'
+          root.dataset.intro = ''
+        }
+      } catch (e) {}
+    </script>
     <title>Bryan Fernandez</title>
     <meta name="description" content="Portfolio of Bryan Fernandez, a Computer Science student at FIU and software engineer. Projects, experience, and contact." />
     <meta property="og:type" content="website" />
