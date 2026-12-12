@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect x="0.75" y="0.75" width="30.5" height="30.5" rx="6.5" fill="#fff" stroke="#000" stroke-width="1.5"/>
-  <path fill="#000" d="M7 0H16V32H7A7 7 0 0 1 0 25V7A7 7 0 0 1 7 0Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M4.5 8H10.5Q13 8 13 10.5V13Q13 16 11.5 16Q13 16 13 19V21.5Q13 24 10.5 24H4.5ZM7.8 11H10V14.5H7.8ZM7.8 17.5H10V21H7.8Z"/>
-  <path fill="#000" d="M19 8H27.5V11H22.3V14.5H26.5V17.5H22.3V24H19Z"/>
+  <path fill="#8a8a8a" d="M13 25H19V28.4H23.5V31H8.5V28.4H13Z"/>
+  <rect x="0.7" y="1.7" width="30.6" height="23.6" rx="3" fill="#000" stroke="#fff" stroke-width="1.4"/>
+  <path fill="#fff" fill-rule="evenodd" d="M4.4 6.4H12.2A3.2 3.2 0 0 1 15.4 9.6V12.1L14.1 13.4L15.4 14.7V17.2A3.2 3.2 0 0 1 12.2 20.4H4.4ZM7.9 9.2H10.5A1.4 1.4 0 0 1 11.9 10.6V10.6A1.4 1.4 0 0 1 10.5 12H7.9ZM7.9 14.8H10.5A1.4 1.4 0 0 1 11.9 16.2V16.2A1.4 1.4 0 0 1 10.5 17.6H7.9Z"/>
+  <path fill="#fff" fill-rule="evenodd" d="M17.6 6.4H27.6V9.3H21.1V11.95H26V14.85H21.1V20.4H17.6Z"/>
 </svg>
